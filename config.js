@@ -4,16 +4,16 @@
 window.COUNTROS = {
   // Price for one month. Example: basic: "₱1,500". Leave "" to show "Price on request".
   prices: {
-    basic: "",
-    pro: "",
-    proPlus: ""
+    basic: "₱2,490",
+    pro: "₱4,490",
+    proPlus: "₱6,490"
   },
 
   // How customers reach you. Anything left as "" stays hidden.
-  // This becomes public, so use a business email and number, not your private ones.
+  // Everyone can see these.
   contact: {
-    email: "",
-    phone: "",
-    messenger: ""   // full link, for example "https://m.me/yourpage"
+    email: "jephonealbor19@gmail.com",
+    phone: "+63 994 667 4407",
+    facebook: "https://www.facebook.com/JPHONVJVisuals/"
   }
 };

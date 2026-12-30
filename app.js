@@ -18,7 +18,7 @@
   let plan = '';
   const links = () => {
     const box = $('#contact-links'), ask = plan ? `I would like CountrOS ${plan}` : 'I would like to try CountrOS';
-    const list = [contact.email && ['Email us', `mailto:${contact.email}?subject=${encodeURIComponent(ask)}`], contact.phone && [`Call ${contact.phone}`, `tel:${contact.phone.replace(/[^+\d]/g, '')}`], contact.messenger && ['Message us', contact.messenger]].filter(Boolean);
+    const list = [contact.email && ['Email us', `mailto:${contact.email}?subject=${encodeURIComponent(ask)}`], contact.phone && [`Call ${contact.phone}`, `tel:${contact.phone.replace(/[^+\d]/g, '')}`], contact.facebook && ['Facebook page', contact.facebook]].filter(Boolean);
     box.replaceChildren(...list.map(([t, h], i) => { const a = document.createElement('a'); a.className = 'pill' + (i ? '' : ' solid'); a.textContent = t; a.href = h; return a; }));
     if (list.length) $('#contact-text').textContent = plan ? `Tell us about your shop and we will set up ${plan} with you.` : 'Tell us about your shop, and we will show you CountrOS with your own menu.';
   };
