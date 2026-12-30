@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CountrOS</title>
+<meta name="description" content="CountrOS joins your counter, your self-order kiosk and your back office. Point of sale for cafés, restaurants and shops in the Philippines.">
+<meta property="og:title" content="CountrOS">
+<meta property="og:description" content="One order, from the first tap to the final count.">
+<meta name="theme-color" content="#2f4a52">
+<link rel="icon" href="assets/countros-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="top">
+  <a class="logo" href="#main" aria-label="CountrOS, back to the top"><img src="assets/countros-on-dark.svg" alt="" width="794" height="125"></a>
+  <nav aria-label="Main">
+    <a href="#order">How it works</a>
+    <a href="#pos">Apps</a>
+    <a href="#plans">Plans</a>
+    <a href="#questions">Questions</a>
+    <a id="signin" hidden>Client sign in</a>
+  </nav>
+  <a class="pill" href="#contact">Get CountrOS</a>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-text">
+    <h1><span class="line"><span>One order, from the first tap</span></span> <span class="line"><span>to the final count.</span></span></h1>
+    <div class="hero-side">
+      <p>CountrOS joins your counter, your self-order kiosk and your back office, so every sale lands in one place.</p>
+      <p class="actions"><a class="pill solid" href="#plans">See the plans</a> <a class="text-link" href="#order">Follow an order</a></p>
+    </div>
+  </div>
+  <div class="scene" id="scene" role="img" aria-label="CountrPOS on a tablet and CountrKIOSK on a tall screen, standing on a shop counter">
+    <div class="glow"></div>
+    <div class="set">
+      <div class="tablet"><div class="screen wide" data-screen="hero-pos"></div><i class="stand"></i></div>
+      <div class="kiosk"><div class="screen tall" data-screen="hero-kiosk"></div><i class="foot"></i></div>
+      <div class="slip" aria-hidden="true"><b>Kape Aurora</b><span>ORDER SLIP</span><hr><p>Café Latte, Large<em>150.00</em></p><p>2 Ensaymada<em>130.00</em></p><hr><p><strong>Total</strong><em><strong>280.00</strong></em></p></div>
+    </div>
+    <div class="counter"></div>
+  </div>
+</section>
+
+<section class="story" id="order">
+  <div class="stage" aria-hidden="true">
+    <div class="ring">
+      <svg viewBox="0 0 124 120"><path class="track" d="M92 23H55A37 37 0 0 0 55 97H112"/><path class="trail" id="trail" d="M92 23H55A37 37 0 0 0 55 97H112"/></svg>
+      <div class="show tall-show" data-show="0"><div class="screen tall" data-screen="kiosk-review"></div></div>
+      <div class="show" data-show="1"><div class="screen wide" data-screen="pay"></div></div>
+      <div class="show" data-show="2"><div class="screen wide" data-screen="preparing"></div></div>
+      <div class="show" data-show="3"><div class="screen wide" data-screen="dispatch"></div></div>
+      <div class="show" data-show="4"><div class="screen wide" data-screen="dash"></div></div>
+      <svg class="over" viewBox="0 0 124 120"><circle id="dot" cx="92" cy="23" r="6"/></svg>
+    </div>
+  </div>
+  <div class="steps">
+    <article><h2>Mara orders at the kiosk.</h2><p>A large latte and two ensaymada. She picks the size, adds a note and gets a number. The order is on the cashier’s screen before she reaches the counter.</p></article>
+    <article><h2>The cashier takes the payment.</h2><p>Cash, card, e-wallet, QR Ph or bank transfer. One bill can be split across several. Senior and PWD discounts are worked out item by item.</p></article>
+    <article><h2>The kitchen starts once it is paid.</h2><p>The order moves to Preparing by itself. Each item is ticked off as it is made, so nothing leaves the kitchen half finished.</p></article>
+    <article><h2>Everyone sees that it is ready.</h2><p>It moves to Dispatch, and the kiosk can show the number for Mara to collect. One tap on Served closes the order.</p></article>
+    <article><h2>The figures add themselves up.</h2><p>Sales, payments, stock and best sellers are already in the Back Office. The owner can look from a laptop or a phone.</p></article>
+    <article class="last"><h2>The dot in our logo is that order.</h2><p>The C is the counter it crosses. Every sale takes the same path, from your customer to your records.</p></article>
+  </div>
+</section>
+
+<section class="pos" id="pos">
+  <div class="intro">
+    <h2>CountrPOS keeps selling when the internet stops.</h2>
+    <p>Every sale is saved on the tablet first, then sent. Try it: switch the connection off and watch the sales wait their turn.</p>
+    <button class="switch" id="net" type="button" role="switch" aria-checked="true"><i></i><span>Internet is on</span></button>
+    <p class="status" id="net-status" role="status">All sales sent.</p>
+  </div>
+  <div class="device"><div class="screen wide" data-screen="offline"></div></div>
+  <ul class="facts">
+    <li><b>Tables</b>Draw your halls, then see which tables are free, unpaid or ready.</li>
+    <li><b>Shifts</b>Cash is counted before the expected amount is shown. X and Z readings included.</li>
+    <li><b>Approvals</b>Discounts, voids and refunds ask for someone with permission.</li>
+    <li><b>Devices</b>Runs on Android tablets and phones.</li>
+  </ul>
+</section>
+
+<section class="kio" id="kiosk">
+  <div class="wipe" id="wipe"></div>
+  <div class="intro">
+    <h2>CountrKIOSK wears your colours, not ours.</h2>
+    <p>Your logo, your photo or video, your words. Change them in the Back Office and the kiosk follows.</p>
+    <label for="shop">Your shop’s name</label>
+    <input id="shop" type="text" maxlength="22" placeholder="Kape Aurora" autocomplete="off">
+    <fieldset id="looks"><legend>Your colour</legend></fieldset>
+  </div>
+  <div class="stand-kiosk"><div class="kiosk big"><div class="screen tall" data-screen="kiosk-welcome"></div></div></div>
+  <div class="stand-kiosk second"><div class="kiosk big"><div class="screen tall" data-screen="kiosk-menu"></div></div></div>
+</section>
+
+<section class="office" id="office">
+  <div class="intro">
+    <h2>The Back Office tells you how the shop is doing.</h2>
+    <p>Products, inventory, branches, employees and reports, in any modern browser. Each person sees only what their role allows.</p>
+  </div>
+  <div class="browser"><div class="screen wide" data-screen="office"></div></div>
+  <p class="small">Sample figures.</p>
+  <ul class="facts">
+    <li><b>Inventory</b>Receiving, counts, transfers and purchase orders, with low stock shown early.</li>
+    <li><b>Reports</b>On screen, in Excel or CSV, or printed to PDF.</li>
+    <li><b>Employees</b>Roles, branches and PINs. The owner decides who can do what.</li>
+    <li><b>Audit log</b>Who changed something, and when.</li>
+  </ul>
+</section>
+
+<section class="plans" id="plans">
+  <div class="intro"><h2>Three plans. Start with the counter, add the rest when you need it.</h2></div>
+  <div class="plan-row">
+    <article>
+      <h3>Basic</h3><p class="for">For a shop with a cashier at the counter.</p>
+      <p class="price" data-price="basic">Price on request</p>
+      <ul><li>CountrOS Back Office</li><li>CountrPOS</li></ul>
+      <a class="pill" href="#contact" data-plan="Basic">Choose Basic</a>
+    </article>
+    <article class="pro">
+      <h3>Pro</h3><p class="for">For a shop where customers order by themselves.</p>
+      <p class="price" data-price="pro">Price on request</p>
+      <ul><li>CountrOS Back Office</li><li>CountrPOS</li><li>CountrKIOSK</li></ul>
+      <a class="pill solid" href="#contact" data-plan="Pro">Choose Pro</a>
+    </article>
+    <article>
+      <h3>Pro +</h3><p class="for">For owners who want AI in the system as well.</p>
+      <p class="price" data-price="proPlus">Price on request</p>
+      <ul><li>CountrOS Back Office</li><li>CountrPOS</li><li>CountrKIOSK</li><li>AI integration <em>coming soon</em></li></ul>
+      <a class="pill" href="#contact" data-plan="Pro +">Ask about Pro +</a>
+    </article>
+  </div>
+  <p class="small">You can change plans later. On a lower plan the kiosks stop, but nothing is deleted.</p>
+</section>
+
+<section class="faq" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details><summary>What happens if the internet goes down?</summary><p>CountrPOS keeps selling and printing, and sends the sales when the connection returns. The kiosk asks customers to order at the counter instead, so no order gets lost.</p></details>
+    <details><summary>Can it print official BIR invoices?</summary><p>Not yet. The software must be BIR-accredited and each terminal registered first. Until then, CountrOS prints order slips.</p></details>
+    <details><summary>What if a payment for the plan is late?</summary><p>You see a reminder for seven days. After that the Back Office becomes view-only until the payment is recorded. Your POS keeps selling.</p></details>
+    <details><summary>What do I need to start?</summary><p>An Android tablet for the POS, one more for the kiosk if you want it, and a browser for the Back Office. You receive a sign-in, add your products, and pair each tablet with a code.</p></details>
+    <details><summary>Does it work for more than one branch?</summary><p>Yes. Each branch has its own stock, devices and people. A manager can be limited to one branch.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="mark" viewBox="0 0 124 120" aria-hidden="true"><path d="M92 23H55A37 37 0 0 0 55 97H112"/><circle cx="84" cy="63" r="17"/></svg>
+  <div>
+    <h2>Put your counter in order.</h2>
+    <p id="contact-text">Contact details will be here soon.</p>
+    <p class="actions" id="contact-links"></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/countros-on-dark.svg" alt="CountrOS" width="794" height="125" loading="lazy">
+  <nav aria-label="Footer"><a href="#pos">CountrPOS</a><a href="#kiosk">CountrKIOSK</a><a href="#office">Back Office</a><a href="#plans">Plans</a><a href="#questions">Questions</a></nav>
+  <p>© <span id="year">2026</span> CountrOS by JPHON. Shop names and figures on this page are examples.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="screens.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
