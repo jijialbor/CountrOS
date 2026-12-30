@@ -6,7 +6,7 @@ window.COUNTROS = {
   prices: {
     basic: "₱2,490",
     pro: "₱4,490",
-    proPlus: "₱6,490"
+    proPlus: ""
   },
 
   // How customers reach you. Anything left as "" stays hidden.
