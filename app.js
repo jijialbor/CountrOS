@@ -15,7 +15,6 @@
     const p = prices[el.dataset.price];
     if (p) { el.textContent = p; const s = document.createElement('small'); s.textContent = ' a month'; el.append(s); el.classList.add('set-price'); }
   }
-  if (cfg.signIn) { const a = $('#signin'); a.href = cfg.signIn; a.hidden = false; }
   let plan = '';
   const links = () => {
     const box = $('#contact-links'), ask = plan ? `I would like CountrOS ${plan}` : 'I would like to try CountrOS';

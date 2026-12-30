@@ -15,8 +15,5 @@ window.COUNTROS = {
     email: "",
     phone: "",
     messenger: ""   // full link, for example "https://m.me/yourpage"
-  },
-
-  // The address where clients sign in to the Back Office, once it is online.
-  signIn: ""
+  }
 };

@@ -21,7 +21,7 @@ section { position: relative; } section[id] { scroll-margin-top: 0; }
 /* ---------- header ---------- */
 header#top { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; gap: 32px; padding: 18px var(--pad); color: var(--ice); transition: transform .5s var(--ease), background .4s; }
 #top.solid { background: #223033; } #top.away { transform: translateY(-101%); }
-.logo img { width: 158px; height: auto; } #top nav { display: flex; gap: 30px; margin-left: auto; } #top nav a { text-decoration: none; font-size: 17px; padding: 10px 0; background: linear-gradient(currentColor, currentColor) 0 80% / 0 1px no-repeat; transition: background-size .4s var(--ease); } #top nav a:hover { background-size: 100% 1px; } #top nav a[hidden] { display: none; }
+.logo img { width: 158px; height: auto; } #top nav { display: flex; gap: 30px; margin-left: auto; } #top nav a { text-decoration: none; font-size: 17px; padding: 10px 0; background: linear-gradient(currentColor, currentColor) 0 80% / 0 1px no-repeat; transition: background-size .4s var(--ease); } #top nav a:hover { background-size: 100% 1px; }
 #top .pill { min-height: 44px; }
 
 /* ---------- hero ---------- */
